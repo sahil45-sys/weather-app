@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,
+        initial-scale=1.0">
+    <title>login form |sahil</title>
+    <link rel="stylesheet" href="style2.css">
+    <link href='https://cdn.boxicons.com/3.0.6/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <script>
+        function loginUser() {
+            // FIXED username & password
+            const correctUser = "sahil";
+            const correctPass = "45@264";
+
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            if (user === correctUser && pass === correctPass) {
+                sessionStorage.setItem("loggedIn", "true");
+                window.location.href = "weather.html";
+            } else {
+                alert("Wrong username or password!");
+            }
+        }
+    </script>
+
+</head>
+
+<body>
+    <div class="wrapper">
+        <form action="">
+            <h1>login</h1>
+            <div class="input-box">
+                <input type="text" id="username" placeholder="username" required>
+                <i class='bx  bx-user'></i>
+            </div>
+            <div class="input-box">
+                <input type="password" id="password" placeholder="password" required>
+                <i class='bx  bx-lock'></i>
+            </div>
+            <div class="remember-forgot">
+                <label><input type="checkbox">Remember me</label>
+                <a href="#">Forgot Password</a>
+            </div>
+            <button type="button" class="btn" onclick="loginUser()">Login</button>
+            <div class=" register-link">
+                <p>Dont have an account? <a href="#">Register</a></p>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+</html>
